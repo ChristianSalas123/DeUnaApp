@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "884924659083",
+    "project_id": "d-una-a50fd",
+    "storage_bucket": "d-una-a50fd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884924659083:android:7a26f564b2be192b422b8e",
+        "android_client_info": {
+          "package_name": "com.example.d_una"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI_SDnOckiyHH-jJx0bVqGaHjfufZ1gtE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
